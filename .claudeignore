@@ -1,0 +1,10 @@
+@"
+references/
+assets/
+build/
+*.jpg
+*.png
+*.iso
+*.elf
+*.o
+"@ | Set-Content -Encoding UTF8 C:\Users\arnav\OrbitOS\.claudeignore

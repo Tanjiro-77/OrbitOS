@@ -1,0 +1,79 @@
+# OrbitOS - Gitignore for Linux OS Build
+# Ignore large build outputs that would exceed GitHub's file limits
+
+# ISO and disk image outputs
+*.iso
+*.img
+*.iso.sha256
+*.iso.md5
+*.torrent
+
+# Build directories
+src/dist/
+src/work/
+src/chroot/
+src/new_building_os/
+src/image/
+
+# Legacy kernel build outputs
+legacy-c-kernel/build/
+
+# Screenshots and artwork (large binary files)
+screenshots/
+screenshot.png
+
+# Generated logos and artifacts (can be regenerated)
+logo/generated/
+generated/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.code-workspace
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Build logs
+*.log
+
+# Package caches
+/var/lib/apt/lists/*_partial
+
+# Local config files (not for distribution)
+config/local.json
+*.local.json
+.env
+*.env
